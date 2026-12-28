@@ -1,0 +1,6 @@
+{
+  "appId": "com.custom.librereader",
+  "appName": "LibreReader",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
